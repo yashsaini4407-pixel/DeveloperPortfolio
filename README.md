@@ -1,30 +1,33 @@
-# Yash Saini — Developer Portfolio
+# DeveloperPortfolio
 
-> B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2024-28
+A collection of Linux system documentation, shell scripting exercises, GitHub and REST API practice, and a personal developer portfolio.
 
----
+## Sections
 
-## Repository Index
+1. Linux - System profile and Linux command outputs.
+2. ShellScripts - System information and automated backup scripts.
+3. API - GitHub REST API and JSONPlaceholder API exercises.
+4. Portfolio - Technical resume and semester-wise learning roadmap.
 
-| Repository | Description | Tech Stack | Status |
-|---|---|---|---|
-| [cse103-lab-LAB3](https://github.com/yashsaini4407-pixel/cse103-lab-LAB3) | CSE103 lab work | Git, Python, Bash | Active |
-| [developer-portfolio](https://github.com/yashsaini4407-pixel/developer-portfolio) | Portfolio index | Markdown | Active |
+## About
 
----
+B.Tech Computer Science and Engineering Student  
+K.R. Mangalam University  
+Batch: 2026-2030
 
-## Current Skills
+## Skills
 
-- Python – 50%
-- Linux / Bash – 40%
-- Git / GitHub – 50%
+- Python
+- Linux and Bash
+- Git and GitHub
+- HTML and CSS
+- REST APIs
 
----
+## Profiles
 
-## Learning Roadmap
+- GitHub: https://github.com/yashsaini4407-pixel
+- LinkedIn: https://www.linkedin.com/in/yash-saini-602791430/
 
-Currently learning Python, Git, Linux and Computer Science fundamentals.
+## Project
 
-## Progress Tracker
-
-Working on CSE103 lab assignments and GitHub projects.
+DeveloperPortfolio - A practical collection of programming, Linux, Git, API, and portfolio development work.
