@@ -1,0 +1,23 @@
+========================================
+        SYSTEM INFORMATION REPORT
+========================================
+Name: Yash
+Roll Number: 2601010132
+Date: Fri Dec  4 16:25:01 UTC 2026
+
+CPU INFORMATION
+CPU Model: 13th Gen Intel(R) Core(TM) i5-1335U
+CPU Cores: 12
+
+RAM INFORMATION
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       540Mi       6.9Gi       4.1Mi       279Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+TOP 3 CPU PROCESSES
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24148 15348 ?        Ss   15:39   0:01 /sbin/init
+root          94  0.0  0.1  34820 12088 ?        Ss   15:39   0:00 /usr/lib/systemd/systemd-udevd
+root         125  0.0  0.3  44096 29848 ?        Ss   15:39   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+
+Report generated successfully.
